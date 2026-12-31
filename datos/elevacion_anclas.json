@@ -1,0 +1,324 @@
+[
+ {
+  "linea": "L1",
+  "nombre": "Colorados",
+  "lat": 7.1762,
+  "lon": -73.1363,
+  "msnm": 777.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Café Madrid",
+  "lat": 7.1631,
+  "lon": -73.1403,
+  "msnm": 626.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Kennedy",
+  "lat": 7.1526,
+  "lon": -73.1337,
+  "msnm": 745.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Hospital del Norte",
+  "lat": 7.149,
+  "lon": -73.1347,
+  "msnm": 792.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Portal del Norte",
+  "lat": 7.1464,
+  "lon": -73.1307,
+  "msnm": 806.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Quebradaseca",
+  "lat": 7.1221,
+  "lon": -73.1281,
+  "msnm": 954.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "San Mateo (Centro)",
+  "lat": 7.1186,
+  "lon": -73.1267,
+  "msnm": 955.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Puerta del Sol",
+  "lat": 7.1061,
+  "lon": -73.1137,
+  "msnm": 951.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Diamante",
+  "lat": 7.0953,
+  "lon": -73.1105,
+  "msnm": 917.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Provenza",
+  "lat": 7.0903,
+  "lon": -73.1096,
+  "msnm": 921.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Molinos",
+  "lat": 7.0752,
+  "lon": -73.1082,
+  "msnm": 866.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Cañaveral",
+  "lat": 7.0707,
+  "lon": -73.105,
+  "msnm": 849.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Lagos",
+  "lat": 7.0667,
+  "lon": -73.0997,
+  "msnm": 852.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Papi Quiero Piña",
+  "lat": 7.0616,
+  "lon": -73.091,
+  "msnm": 894.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "UPB – HIC",
+  "lat": 7.0381,
+  "lon": -73.0722,
+  "msnm": 965.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "La Españolita",
+  "lat": 7.0171,
+  "lon": -73.0576,
+  "msnm": 1038.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Piedecuesta Norte (Delacuesta)",
+  "lat": 7.0023,
+  "lon": -73.0554,
+  "msnm": 1030.0
+ },
+ {
+  "linea": "L1",
+  "nombre": "Paseo del Puente",
+  "lat": 6.9755,
+  "lon": -73.0468,
+  "msnm": 978.0
+ },
+ {
+  "linea": "L2",
+  "nombre": "Parque Floridablanca",
+  "lat": 7.0626,
+  "lon": -73.0859,
+  "msnm": 933.0
+ },
+ {
+  "linea": "L2",
+  "nombre": "Cacique – Neomundo",
+  "lat": 7.0994,
+  "lon": -73.1074,
+  "msnm": 957.0
+ },
+ {
+  "linea": "L2",
+  "nombre": "Cabecera",
+  "lat": 7.115,
+  "lon": -73.1088,
+  "msnm": 989.0
+ },
+ {
+  "linea": "L2",
+  "nombre": "San Pío",
+  "lat": 7.1186,
+  "lon": -73.1104,
+  "msnm": 999.0
+ },
+ {
+  "linea": "L2",
+  "nombre": "Megamall – HUS",
+  "lat": 7.1295,
+  "lon": -73.1132,
+  "msnm": 1029.0
+ },
+ {
+  "linea": "L2",
+  "nombre": "Estadio",
+  "lat": 7.1367,
+  "lon": -73.1166,
+  "msnm": 1016.0
+ },
+ {
+  "linea": "L2",
+  "nombre": "UIS",
+  "lat": 7.1389,
+  "lon": -73.1203,
+  "msnm": 997.0
+ },
+ {
+  "linea": "L2",
+  "nombre": "UDI",
+  "lat": 7.1384,
+  "lon": -73.1242,
+  "msnm": 977.0
+ },
+ {
+  "linea": "L3",
+  "nombre": "Provenza",
+  "lat": 7.0903,
+  "lon": -73.1096,
+  "msnm": 921.0
+ },
+ {
+  "linea": "L3",
+  "nombre": "INEM",
+  "lat": 7.0854,
+  "lon": -73.1186,
+  "msnm": 904.0
+ },
+ {
+  "linea": "L3",
+  "nombre": "Plaza Mayor – Real de Minas",
+  "lat": 7.103,
+  "lon": -73.1245,
+  "msnm": 926.0
+ },
+ {
+  "linea": "L3",
+  "nombre": "UTS – Acrópolis",
+  "lat": 7.105,
+  "lon": -73.1238,
+  "msnm": 927.0
+ },
+ {
+  "linea": "L3",
+  "nombre": "La Isla",
+  "lat": 7.1078,
+  "lon": -73.1161,
+  "msnm": 957.0
+ },
+ {
+  "linea": "L4",
+  "nombre": "La Isla",
+  "lat": 7.1078,
+  "lon": -73.1161,
+  "msnm": 957.0
+ },
+ {
+  "linea": "L4",
+  "nombre": "San Francisco",
+  "lat": 7.1312,
+  "lon": -73.125,
+  "msnm": 983.0
+ },
+ {
+  "linea": "L4",
+  "nombre": "UIS",
+  "lat": 7.1389,
+  "lon": -73.1203,
+  "msnm": 997.0
+ },
+ {
+  "linea": "L5",
+  "nombre": "Puerta del Sol",
+  "lat": 7.1061,
+  "lon": -73.1137,
+  "msnm": 951.0
+ },
+ {
+  "linea": "L5",
+  "nombre": "Terminal de Transportes",
+  "lat": 7.088,
+  "lon": -73.1291,
+  "msnm": 813.0
+ },
+ {
+  "linea": "L5",
+  "nombre": "Puente El Bueno",
+  "lat": 7.0887,
+  "lon": -73.1334,
+  "msnm": 791.0
+ },
+ {
+  "linea": "L5",
+  "nombre": "Hotel San Juan",
+  "lat": 7.0852,
+  "lon": -73.1605,
+  "msnm": 732.0
+ },
+ {
+  "linea": "L5",
+  "nombre": "El Poblado",
+  "lat": 7.0763,
+  "lon": -73.1671,
+  "msnm": 688.0
+ },
+ {
+  "linea": "L5",
+  "nombre": "Parque principal de Girón",
+  "lat": 7.0675,
+  "lon": -73.1694,
+  "msnm": 705.0
+ },
+ {
+  "linea": "L6",
+  "nombre": "Hotel San Juan",
+  "lat": 7.0852,
+  "lon": -73.1605,
+  "msnm": 732.0
+ },
+ {
+  "linea": "L6",
+  "nombre": "Chimitá",
+  "lat": 7.0951,
+  "lon": -73.1697,
+  "msnm": 673.0
+ },
+ {
+  "linea": "L6",
+  "nombre": "Centroabastos",
+  "lat": 7.1028,
+  "lon": -73.1672,
+  "msnm": 667.0
+ },
+ {
+  "linea": "L6",
+  "nombre": "Avisin",
+  "lat": 7.1234,
+  "lon": -73.1582,
+  "msnm": 654.0
+ },
+ {
+  "linea": "L7",
+  "nombre": "Avisin",
+  "lat": 7.1234,
+  "lon": -73.1582,
+  "msnm": 654.0
+ },
+ {
+  "linea": "L7",
+  "nombre": "Aeropuerto Palonegro",
+  "lat": 7.1281,
+  "lon": -73.1814,
+  "msnm": 1193.0
+ }
+]

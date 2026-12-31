@@ -1,0 +1,109 @@
+LICENCIA PROPIETARIA - TODOS LOS DERECHOS RESERVADOS
+
+Copyright (c) 2026 Luis Andres Gonzalez Corzo. Todos los derechos reservados.
+
+1. DEFINICIONES
+
+"Titular": Luis Andres Gonzalez Corzo, titular de los derechos sobre la Obra.
+"Obra": el código fuente, los textos, los informes, el diseño de las páginas y
+los demás contenidos originales de este repositorio, en todas sus versiones,
+con exclusión del Material de Terceros descrito en la sección 6.
+"Documentos": los archivos README.md, informe.md, informe_fase1.md y
+alimentadoras.md de este repositorio.
+"Capturas": imágenes fijas o grabaciones de pantalla del mapa interactivo
+(vista_previa.html o su versión publicada en la web por el Titular).
+
+2. RESERVA DE DERECHOS
+
+Salvo lo permitido en la sección 3, el acceso a la Obra, por cualquier medio,
+no concede licencia ni derecho alguno sobre ella, ni expreso ni tácito. Con esa
+salvedad, sin autorización previa, expresa y escrita del Titular queda
+prohibido, total o parcialmente:
+
+  a) usar o ejecutar la Obra, con o sin fines comerciales;
+  b) copiarla, reproducirla o almacenarla;
+  c) modificarla, traducirla, adaptarla o crear obras derivadas;
+  d) publicarla, distribuirla, comunicarla al público, sublicenciarla,
+     venderla, alquilarla o cederla;
+  e) incorporarla a otros proyectos, productos, servicios, estudios,
+     propuestas o licitaciones, públicos o privados;
+  f) presentarla como propia o eliminar los avisos de autoría;
+  g) usarla para entrenar, ajustar o evaluar modelos de inteligencia
+     artificial, o incluirla en conjuntos de datos, o extraerla de forma
+     automatizada con esos fines.
+
+3. PERMISO PARA DIFUNDIR LOS DOCUMENTOS Y LAS CAPTURAS
+
+Para que la propuesta pueda conocerse y debatirse, cualquier persona, medio de
+comunicación o entidad pública o privada puede, gratuitamente y sin pedir
+permiso, leer, descargar, copiar, imprimir, compartir y publicar los
+Documentos, completos o por secciones íntegras, así como hacer y publicar
+Capturas. También puede consultar el mapa en la página web en que lo publique
+el Titular y enlazarla. Todo ello, si cumple estas condiciones:
+
+  a) citar de forma visible a "Luis Andres Gonzalez Corzo" como autor;
+  b) no modificar su contenido, e indicar cuando se comparta solo una parte.
+     Las Capturas pueden recortarse, cambiar de tamaño y llevar señalamientos
+     o rótulos, si no se altera ni se tergiversa la propuesta;
+  c) no venderlos ni cobrar específicamente por el acceso a ellos. Está
+     permitida su difusión en medios de comunicación que se financien con
+     publicidad o suscripciones;
+  d) no dar a entender que el autor respalda a quien los difunde, ni que la
+     propuesta es un proyecto oficial;
+  e) en las Capturas, conservar o incluir además el crédito
+     "© OpenStreetMap" por el mapa base.
+
+Este permiso no cubre el código fuente, la copia o republicación del mapa
+interactivo ni los demás archivos de la Obra, ni autoriza a incorporar los
+Documentos o las Capturas a estudios, contratos o licitaciones, ni los usos del
+literal g) de la sección 2. Termina automáticamente para quien incumpla sus
+condiciones.
+
+4. OTRAS AUTORIZACIONES
+
+Cualquier otra autorización debe constar por escrito, se limita a lo que indique
+expresamente, es intransferible y no exclusiva salvo pacto en contrario. El
+silencio o la tolerancia del Titular no constituyen autorización ni renuncia.
+
+5. LÍMITES LEGALES
+
+Esta licencia no restringe los usos que la ley aplicable permita sin
+autorización del titular y que no puedan excluirse, como el derecho de cita, ni
+los derechos mínimos que los usuarios de una plataforma de alojamiento
+reciban por las condiciones de servicio de esa plataforma.
+
+6. MATERIAL DE TERCEROS
+
+El siguiente material NO está cubierto por esta licencia. Se rige por sus
+propias condiciones, que prevalecen sobre este documento:
+
+  a) Datos de OpenStreetMap: (c) colaboradores de OpenStreetMap, disponibles
+     bajo la Open Database License (ODbL) 1.0.
+     https://www.openstreetmap.org/copyright
+     https://opendatacommons.org/licenses/odbl/1-0/
+     Incluye los archivos datos/osm_*.json. En la medida en que otros
+     archivos de este repositorio (por ejemplo, trazados, estaciones y
+     archivos GeoJSON) constituyan una base de datos derivada según la ODbL,
+     esa base de datos se ofrece bajo la ODbL 1.0 y las prohibiciones de la
+     sección 2 no se le aplican.
+  b) Datos del DANE (Colombia): censo CNPV 2018, Marco Geoestadístico Nacional
+     y proyecciones de población, sujetos a las condiciones del DANE.
+  c) Datos de elevación SRTM, obtenidos mediante OpenTopoData, sujetos a las
+     condiciones de sus proveedores.
+  d) Bibliotecas, herramientas y cualquier otro componente ajeno, incluido
+     Leaflet, sujetos a sus respectivas licencias.
+
+7. AUSENCIA DE GARANTÍA
+
+La Obra se ofrece "tal cual", sin garantías de ningún tipo. Contiene
+estimaciones y trazados preliminares que no constituyen un estudio técnico, de
+ingeniería ni oficial. En la medida permitida por la ley, el Titular no
+responde por los daños derivados de su uso.
+
+8. INCUMPLIMIENTO Y LEY APLICABLE
+
+El uso no autorizado puede dar lugar a acciones civiles y penales. Esta
+licencia se rige por las leyes de la República de Colombia, incluidas la Ley
+23 de 1982 y la Decisión Andina 351 de 1993, y por los tratados
+internacionales aplicables. Si alguna cláusula resulta inválida, las demás
+conservan su vigencia.
