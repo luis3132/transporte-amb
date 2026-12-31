@@ -43,7 +43,7 @@ ALIM = {
  "AB6": (B, "La Joya – Alfonso López", ["La Joya"], MONO, False),
  "AB7": (B, "El Tejar – Lagos del Cacique – Hacienda San Juan – San Bernardo (circular)", ["Lagos del Cacique"], "PE", False),
  "AB8": (B, "El Nogal – Villa Luz Norte – El Pablón", ["El Nogal", "Villa Luz Norte", "El Pablón"], None, False),
- "AB10": (B, "Girardot – La Feria – 23 de Junio – Santander", ["Santander"], MONO, False),
+ "AB10": (B, "23 de Junio – Santander – La Feria – Girardot (circular)", ["Santander"], MONO, False),
  "AB11": (B, "Antonia Santos – La Aurora – Las Américas – Cabecera – Sotomayor", ["Antonia Santos", "La Aurora", "Las Américas", "Cabecera del Llano", "Sotomayor"], MONO, True),
  "AB12": (B, "Estoraques – Brisas del Mutis – Mutis – Balconcitos (circular)", ["Estoraques", "Brisas del Mutis", "Mutis"], None, False),
  "AB13": (B, "La Victoria – San Miguel – Candiles (circular)", ["La Victoria", "San Miguel"], MONO, False),
@@ -292,9 +292,10 @@ def prueba_ab(cod):
     elif cod == "AB8":
         ini, caja = est("Colorados"), (7.165, 7.195, -73.145, -73.120)
         ida, vta = [b("El Nogal"), b("Villa Luz Norte"), b("El Pablón")], []
-    elif cod == "AB10":
-        ini, caja = est("Quebradaseca"), (7.105, 7.130, -73.146, -73.124)
-        ida, vta = [P_(7.1248, -73.1351), P_(7.1220, -73.1405, 200), P_(7.1157, -73.1400)], []
+    elif cod == "AB10":   # circuito: entra por la Cl 31 a Santander, sube por la Cra 5 a La Feria y sale por el norte (Cra 4, Cl 25, Cl 22, Cra 13)
+        ini, caja = est("Quebradaseca"), (7.105, 7.131, -73.146, -73.124)
+        ida = [P_(7.1157, -73.1400), P_(7.1220, -73.1405, 200)]
+        vta = [T("Carrera 4", 7.1222, 7.1245, rumbo="N"), T("Calle 22", 7.1245, 7.1265, -73.1325, -73.1280, "E"), T("Carrera 13", 7.1225, 7.1262, rumbo="S")]
     elif cod == "AB11":   # va por Cl 33, Cl 32, Cra 35 y Cl 45; vuelve por Cl 48, Cra 36, Cl 34 y Cl 36
         ini, caja = est("San Mateo (Centro)"), (7.108, 7.131, -73.130, -73.104)
         ida = [c("Calle 32", "E", 7.123, 7.130, -73.1145, -73.1090), c("Carrera 35", "S", 7.1215, 7.1275, -73.112, -73.108),
@@ -369,7 +370,7 @@ ENTRADAS = [[("Calle 27", "E"), ("Diagonal 26", "N")], [("Carrera 3 Este", "S"),
             [("Carrera 1", "S"), ("Calle 27", "E"), ("Diagonal 26", "N")], [("Calle 28", "E"), ("Diagonal 26", "N")]]
 REGRESOS = ["Calle 31", "Calle 33", "Calle 34", "Calle 36", "Calle 38"]; PUNTOS["AF5"] = "a medida, v2"; PUNTOS["AB3"] = "a medida, v1"; PUNTOS_V = {"AF6": "circuito, v3"}; PUNTOS["AB7"] = "a medida, v2"; PUNTOS["AP4"] = "circuito, v1"; PUNTOS_V["AF1"] = "sin Hacienda"
 FIJAS = ("AB4", "AB5", "AB6", "AB8", "AB10", "AB11", "AB12", "AB13", "AP2", "AP3", "AF3")
-for _c in FIJAS: PUNTOS[_c] = {"AB8": "a medida, v2", "AB13": "a medida, v3"}[_c] if _c in ("AB8", "AB13") else "a medida, v1"
+for _c in FIJAS: PUNTOS[_c] = {"AB8": "a medida, v2", "AB10": "a medida, v2", "AB13": "a medida, v3"}[_c] if _c in ("AB8", "AB10", "AB13") else "a medida, v1"
 llave = lambda cod: (_h, cod, repr(ALIM.get(cod)), repr(PUNTOS.get(cod) or PUNTOS_V.get(cod)) + ("sin Hacienda" if cod == "AF1" else ""), cod in CIRCULAR)
 faltan = [c for c in ALIM if llave(c) not in CACHE and c not in ("AF4", "AF5", "AF6", "AB3", "AB7", "AP4", *FIJAS)]
 with mp.get_context("fork").Pool(min(12, mp.cpu_count() - 2)) as pool:

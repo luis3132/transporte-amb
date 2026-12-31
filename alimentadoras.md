@@ -36,7 +36,7 @@ A4 sirve a poca gente, pero incluye la sede Guatiguará de la UIS.
 
 **Esta tabla reemplaza la propuesta de arriba** (códigos A1–A11). AB es Bucaramanga, AF Floridablanca y AP Piedecuesta; no coinciden con los códigos viejos de Metrolínea de las tablas de abajo.
 
-Cobertura con todo: **1.144.015 personas (87,7 %)**, estimado.
+Cobertura con todo: **1.144.131 personas (87,7 %)**, estimado.
 
 | Ruta | Recorrido | km ida / vuelta | km compartidos | Personas que gana |
 |---|---|---|---|---|
@@ -49,10 +49,10 @@ Cobertura con todo: **1.144.015 personas (87,7 %)**, estimado.
 | AB6 | La Joya – Alfonso López ↔ San Mateo (Centro) | 1,9 / 2,0 | 0,3 | 13.474 |
 | AB7 | El Tejar – Lagos del Cacique – Hacienda San Juan – San Bernardo (circular) ↔ Portal Provenza Este (Av. 27 × Cra 29) | 4,5 / 2,6 | 0,7 | 22.930 |
 | AB8 | El Nogal – Villa Luz Norte – El Pablón ↔ Colorados | 4,1 / 1,5 | 0,2 | 5.397 |
-| AB10 | Girardot – La Feria – 23 de Junio – Santander ↔ Quebradaseca | 4,0 / 2,0 | 0,3 | 24.283 |
+| AB10 | 23 de Junio – Santander – La Feria – Girardot (circular) ↔ Quebradaseca | 3,3 / 2,8 | 0,3 | 24.154 |
 | AB11 | Antonia Santos – La Aurora – Las Américas – Cabecera – Sotomayor ↔ San Mateo (Centro) | 4,9 / 4,9 | 0,8 | 13.222 |
-| AB12 | Estoraques – Mutis ↔ Ciudad Bolívar | 2,2 / 2,9 | 0,5 | 18.119 |
-| AB13 | La Victoria – San Miguel – Balconcitos ↔ La Salle | 4,4 / 4,0 | 0,2 | 8.615 |
+| AB12 | Estoraques – Brisas del Mutis – Mutis – Balconcitos (circular) ↔ Ciudad Bolívar | 2,2 / 3,9 | 0,6 | 21.224 |
+| AB13 | La Victoria – San Miguel – Candiles (circular) ↔ La Salle | 3,0 / 3,0 | 0,2 | 3.484 |
 | AF1 | Caldas – San Bernardo – Campanazo – El Reposo – Zapamanga ↔ Portal Provenza Este (Av. 27 × Cra 29) | 3,9 / 3,0 | 0,8 | 28.680 |
 | AF3 | La Ronda – Casco Antiguo – Florida – Santa Colonia (circular) ↔ Buenos Aires | 2,9 / 2,2 | 1,0 | 7.849 |
 | AF4 | Cañaveral – El Bosque (Cra 23 hasta Cl 147) – El Country – Versalles (circular) ↔ Papi Quiero Piña | 4,7 / 7,1 | 0,6 | 31.459 |
@@ -74,11 +74,11 @@ Las ganancias se cruzan entre rutas, así que no se suman.
 **Rehechas (31-dic-2026).**
 - AB4 llega a la Avenida Calle 15 Norte.
 - AB5 llega a la Carrera 28 por la Calle 18 Norte. OpenStreetMap no tiene una Carrera 27 para vehículos en ese sector.
-- AB6 se partió en dos: AB6 (La Joya y Alfonso López) y AB10 (Girardot, La Feria, 23 de Junio y Santander).
+- AB6 se partió en dos: AB6 (La Joya y Alfonso López) y AB10 (Girardot, La Feria, 23 de Junio y Santander). AB10 es un circuito: entra por la Calle 31 y sale por las calles 25 y 22.
 - AB8 y AB9 se fusionaron en AB8. El código AB9 queda libre.
 - AB11 va por las calles 33, 32 y 45 y la Carrera 35; vuelve por la Calle 48, la Carrera 36 y las calles 34 y 36.
 - AF3 y AF6 ya no se repiten en Lagos II. AF6 cierra su circuito por la Calle 38 y la Paralela Oriental. AF3 queda al sur: La Ronda, Casco Antiguo, Florida y Santa Colonia.
-- AB13 va de La Victoria a Balconcitos y regresa por el mismo eje, sin rodear la Ciudadela.
+- AB12 y AB13 son circuitos y ya no se pisan. AB12 va a Estoraques y regresa por Mutis, Balconcitos y la Calle Real. AB13 une La Victoria, San Miguel y Candiles: sube por la Avenida Carrera 17 y baja por la Carrera 17C.
 
 **Combinadas.** AF1 reúne las antiguas AF1 y AF2 en una ruta circular; el código AF2 queda libre.
 

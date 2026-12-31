@@ -49,7 +49,7 @@ La complementan **22 rutas de bus**: un padrón (bus grande) y 21 alimentadores.
 | | Habitantes | Del total |
 |---|---:|---:|
 | Solo las líneas principales | 756.896 | 58,0 % |
-| Con las rutas de bus | 1.144.116 | 87,7 % |
+| Con las rutas de bus | 1.144.131 | 87,7 % |
 
 El total es de 1.304.153 habitantes, según las proyecciones del DANE para 2026.
 
